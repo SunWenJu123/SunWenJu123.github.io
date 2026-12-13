@@ -1,8 +1,8 @@
-- <span class="zh"><strong>北京电子学会高水平博士学位论文</strong>（<strong>优博</strong>），2026。</span><span class="en">Beijing Electronics Society High-Level Doctoral Dissertation Award, 2026.</span>
+- <span class="zh"><strong>北京电子学会高水平博士学位论文（优博）</strong>，2026。</span><span class="en">Beijing Electronics Society High-Level Doctoral Dissertation Award, 2026.</span>
   - <span class="zh">年度仅**10人入选**</span><span class="en">**10 awardees selected annually**.</span> 
 - <span class="zh"><strong>北京交通大学知行奖学金（校长奖学金）</strong>，2026。</span><span class="en">Zhixing Scholarship (President Scholarship) of Beijing Jiaotong University, 2026.</span>
   - <span class="zh">提名奖，<strong>全校 20 人</strong></span><span class="en">Nomination Award; <strong>**20 nominees university-wide**</strong>.</span>
-- <span class="zh"><strong>中国科协青年科技人才培育工程博士生专项计划</strong>（<strong>博士青托</strong>），2025。</span><span class="en">China Association for Science and Technology Young Science and Technology Talent Development Program (Ph.D. Track), 2025.</span>
+- <span class="zh"><strong>中国科协青年科技人才培育工程博士生专项计划（博士青托）</strong>，2025。</span><span class="en">China Association for Science and Technology Young Science and Technology Talent Development Program (Ph.D. Track), 2025.</span>
 - <span class="zh"><strong>博士国家奖学金</strong>，2025。</span><span class="en">National Scholarship for Ph.D. Students, 2025.</span>
 - <span class="zh"><strong>中国铁道学会科学技术奖</strong>，2025。</span><span class="en">China Railway Society Science and Technology Award, 2025.</span>
   - <span class="zh">二等奖，团队排序 9/20</span><span class="en">Second Prize; team ranking: 9/20.</span>
